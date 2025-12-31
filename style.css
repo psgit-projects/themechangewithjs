@@ -1,0 +1,26 @@
+
+:root {
+  --primary-color: #0a6d6d;
+  --bg-color: #f4f4f4;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 60px;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
